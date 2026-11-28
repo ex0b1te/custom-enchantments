@@ -14,7 +14,7 @@ Stay tuned for more updates in the future, or follow me on Modrinth to never mis
 ---
 
 ## 📥 Installation (Datapack)
-> **Note:** This repository holds the source code for multiple datapacks. Do **not** download individual packs via *Code → Download ZIP* – always use the individual `.zip` files under **Releases** or **Modrinth**.
+> **Note:** This repository holds the source code for multiple datapacks. Do **not** download individual packs via *Code → Download ZIP* – always use the individual `.zip` files under **Releases** or **Modrinth**!
 
 1. Download the `.zip` file for the datapack you want from **[Modrinth](https://modrinth.com/user/Ex0b1te)** or the **[Releases](../../releases)** section on GitHub.
 2. Open your Minecraft world folder or server directory and place the `.zip` file into the `datapacks` folder.
