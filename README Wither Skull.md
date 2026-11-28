@@ -7,7 +7,6 @@ Unleash the Wither's **Wither Skull** ability with your Sword in **Minecraft Jav
 ### 1. Forge a Reinforced Sword
 Upgrade your standard Sword at a Smithing Table using a **Wither Skull** and an **Upgrade Template** to create a **Reinforced Sword**.
 
-- **Lava & Fire Safe:** Your Reinforced Sword will not burn in lava or fire.
 - **Required for Wither Skull:** Only a Reinforced Sword can receive the Wither Skull enchantment.
 
 ![Reinforced Sword](https://cdn.modrinth.com/data/cached_images/a4a1f5f587cf19907e6d1405e598c1abefb7b082.png)
