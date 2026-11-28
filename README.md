@@ -11,12 +11,13 @@ Stay tuned for more updates in the future, or follow me on Modrinth to never mis
 - Adds brand-new custom enchantments for weapons
 - Designed for **Minecraft Java Edition (26.3)**
 
-
 ---
 
 ## 📥 Installation (Datapack)
-1. Download the latest version from **[Modrinth](https://modrinth.com/user/Ex0b1te)** or the **Releases** section on GitHub.
-2. Open your Minecraft world folder or in the server directory and place the `.zip` file into the `datapacks` directory.
+> **Note:** This repository holds the source code for multiple datapacks. Do **not** download individual packs via *Code → Download ZIP* – always use the individual `.zip` files under **Releases** or **Modrinth**.
+
+1. Download the `.zip` file for the datapack you want from **[Modrinth](https://modrinth.com/user/Ex0b1te)** or the **[Releases](../../releases)** section on GitHub.
+2. Open your Minecraft world folder or server directory and place the `.zip` file into the `datapacks` folder.
 3. Run `/reload` in-game (or restart your server).
 
 ---
@@ -29,7 +30,9 @@ Right now, all updates, bug reports, and questions are handled directly here on 
 
 ---
 
-## 🔗 Links
+## 🔗 Links & Other Projects
 - **Modrinth:** [modrinth.com/user/Ex0b1te](https://modrinth.com/user/Ex0b1te)
+- **GitHub Releases:** [Download individual datapack ZIPs](../../releases)
 - **GitHub Issues:** [Report a Bug / Suggest a Feature](../../issues)
-- **Check out my other projects: Vanilla Recipes Reforged** https://modrinth.com/datapack/vanilla-recipes-reforged
+- **Check out my other projects:**
+  - [Vanilla Recipes Reforged](https://modrinth.com/datapack/vanilla-recipes-reforged) on Modrinth
