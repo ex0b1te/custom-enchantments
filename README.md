@@ -10,14 +10,13 @@ Stay tuned for more updates in the future, or follow me on Modrinth to never mis
 ## ✨ Features
 - Adds brand-new custom enchantments for weapons
 - Designed for **Minecraft Java Edition (26.3)**
-- Balanced for Survival & Multiplayer servers
-- *(Optional: Hier kannst du noch 2–3 deiner konkreten Enchantments auflisten, z. B. Name + kurzer Effekt)*
+- Vanilla Recipes Reforged
 
 ---
 
 ## 📥 Installation (Datapack)
 1. Download the latest version from **[Modrinth](https://modrinth.com/user/Ex0b1te)** or the **Releases** section on GitHub.
-2. Open your Minecraft world folder and place the `.zip` file into the `datapacks` directory.
+2. Open your Minecraft world folder or in the server directory and place the `.zip` file into the `datapacks` directory.
 3. Run `/reload` in-game (or restart your server).
 
 ---
