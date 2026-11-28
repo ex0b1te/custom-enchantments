@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": [
+    "minecraft:netherite_sword"
+  ],
+  "addition": [
+    "minecraft:wither_skeleton_skull"
+  ],
+  "template": [
+    "minecraft:netherite_upgrade_smithing_template"
+  ],
+  "result": {
+    "id": "netherite_sword",
+    "components": {
+      "minecraft:lore": [
+        {
+          "text": "Wither Skull Rdy!",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_name": {
+        "text": "Reinforced Sword",
+        "color": "aqua",
+        "italic": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 9999,
+        "animation": "none",
+        "has_consume_particles": false
+      },
+      "minecraft:damage_resistant": {
+        "types": "#minecraft:is_fire"
+      }
+    },
+    "count": 1
+  }
+}

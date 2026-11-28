@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "use_mace": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:netherite_sword",
+          "predicates": {
+            "minecraft:enchantments": [
+              {
+                "enchantments": "skull:wither_skull"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "skull:trigger_right_click_cooldown"
+  }
+}
