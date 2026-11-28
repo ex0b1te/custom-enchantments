@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "use_mace": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:netherite_hoe",
+          "predicates": {
+            "minecraft:enchantments": [
+              {
+                "enchantments": "fangs:evoker_fangs"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "fangs:trigger_right_click_cooldown"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": [
+    "minecraft:netherite_hoe"
+  ],
+  "addition": [
+    "minecraft:totem_of_undying"
+  ],
+  "template": [
+    "minecraft:netherite_upgrade_smithing_template"
+  ],
+  "result": {
+    "id": "minecraft:netherite_hoe",
+    "components": {
+      "minecraft:lore": [
+        {
+          "text": "Evoker Fangs rdy!",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_name": {
+        "text": "Reinforced Hoe",
+        "color": "aqua",
+        "italic": false
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 9999,
+        "animation": "none",
+        "has_consume_particles": false
+      },
+      "minecraft:damage_resistant": {
+        "types": "#minecraft:is_fire"
+      }
+    },
+    "count": 1
+  }
+}
