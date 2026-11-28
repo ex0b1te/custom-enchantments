@@ -10,7 +10,7 @@ Stay tuned for more updates in the future, or follow me on Modrinth to never mis
 ## ✨ Features
 - Adds brand-new custom enchantments for weapons
 - Designed for **Minecraft Java Edition (26.3)**
-- Vanilla Recipes Reforged
+
 
 ---
 
@@ -32,3 +32,4 @@ Right now, all updates, bug reports, and questions are handled directly here on 
 ## 🔗 Links
 - **Modrinth:** [modrinth.com/user/Ex0b1te](https://modrinth.com/user/Ex0b1te)
 - **GitHub Issues:** [Report a Bug / Suggest a Feature](../../issues)
+- **Check out my other projects: Vanilla Recipes Reforged** https://modrinth.com/datapack/vanilla-recipes-reforged
