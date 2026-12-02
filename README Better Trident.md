@@ -41,7 +41,7 @@ Since there is no config UI yet, you can adjust or remove parts directly inside 
 
 ---
 
-## 📥 Installation & Updates
+## 📥 Installation & Setup
 1. Download the `.zip` file and place it into your world's or server's `datapacks` folder.
 2. Run /reload in-game.
 3. Important: Rejoin your world (relog) in singleplayer or restart the server in multiplayer so custom enchantments are properly initialized.
