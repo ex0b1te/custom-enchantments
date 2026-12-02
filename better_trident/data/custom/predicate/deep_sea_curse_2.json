@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "weapon.mainhand": {
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantments": "custom:deep_sea_curse",
+                  "levels": 2
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "direct_attacker",
+      "predicate": {
+        "nbt": "{item:{components:{\"minecraft:enchantments\":{\"custom:drowning_strike\":2}}}}"
+      }
+    }
+  ]
+}

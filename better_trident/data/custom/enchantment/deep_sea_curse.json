@@ -1,0 +1,31 @@
+{
+  "description": "Deep Sea Curse",
+  "supported_items": "minecraft:trident",
+  "primary_items": "minecraft:trident",
+  "weight": 5,
+  "max_level": 2,
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 45,
+    "per_level_above_first": 15
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "custom:apply_drown"
+        }
+      }
+    ]
+  }
+}

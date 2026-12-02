@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": [
+    "minecraft:trident"
+  ],
+  "addition": [
+    "minecraft:netherite_ingot"
+  ],
+  "template": [
+    "minecraft:netherite_upgrade_smithing_template"
+  ],
+  "result": {
+    "id": "minecraft:trident",
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Reinforced Trident",
+        "color": "dark_red",
+        "italic": false
+      },
+      "minecraft:damage_resistant": {
+        "types": "#minecraft:is_fire"
+      },
+      "minecraft:max_damage": 2031,
+"minecraft:attribute_modifiers": [
+  {
+    "type": "minecraft:attack_damage",
+    "id": "custom:reinforced_trident_damage",
+    "amount": 10,
+    "operation": "add_value",
+    "slot": "mainhand",
+    "display": {
+      "type": "override",
+      "value": [
+        {
+          "text": "10 ",
+          "color": "dark_green"
+        },
+        {
+          "translate": "attribute.name.attack_damage",
+          "color": "dark_green"
+        }
+      ]
+    }
+  },
+  {
+    "type": "minecraft:attack_speed",
+    "id": "custom:reinforced_trident_speed",
+    "amount": -2.9,
+    "operation": "add_value",
+    "slot": "mainhand",
+    "display": {
+      "type": "override",
+      "value": [
+        {
+          "text": "1.1 ",
+          "color": "dark_green"
+        },
+        {
+          "translate": "attribute.name.attack_speed",
+          "color": "dark_green"
+        }
+      ]
+    }
+  }
+],
+      "minecraft:rarity": "epic"
+    },
+    "count": 1
+  }
+}
