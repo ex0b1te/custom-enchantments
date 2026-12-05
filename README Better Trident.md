@@ -21,10 +21,12 @@ Upgrade your trident progression and combat toolkit in **Minecraft Java Edition*
 <details>
 <summary>✨ Enchantments & Mechanics</summary>
 
-- **Extra Enchantment:** Deep Sea Curse 1 and 2 Steals your enemies breath!
+- **Extra Enchantment:** Deep Sea Curse 1 and 2 Steals your enemies breath! Drown them everywhere!
+- **Bonus Enchantment:** Chain Lightning 1–3 — Chance to arc copper lightning to nearby mobs (**10% / 33% / 50%** chance for **3.0 / 4.0 / 6.0** damage / **1.5 / 2 / 3** hearts), works in melee and when thrown!
 - **Better Loyalty:** Improved Loyalty behavior for smoother trident retrieval
 - **Looting Support:** Use **Looting** on your Trident
-- **[Planned]:** More Enchantments soon!
+- **Better Impaling:** More Damage on every wet mob! Counts when raining or in water!
+
 
 </details>
 
